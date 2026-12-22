@@ -1301,7 +1301,7 @@
   <header class="topbar">
     <h1 class="brand-title">📘 나만의 영어 문장 &amp; 단어 암기장</h1>
     <div class="pills">
-      <span class="stats-pill">암기 <span class="mono" id="memoCountPill">0 / 22</span></span>
+      <span class="stats-pill">암기 <span class="mono" id="memoCountPill">0 / 27</span></span>
       <span class="stats-pill alt">문법 <span class="mono" id="gramCountPill">0 / 16</span></span>
     </div>
   </header>
@@ -1346,7 +1346,7 @@
 
     <div class="card">
       <div class="card-head">
-        <h2 class="card-title">📚 전체 문장 목록 (<span class="mono" id="totalDeckCount">22</span>개)</h2>
+        <h2 class="card-title">📚 전체 문장 목록 (<span class="mono" id="totalDeckCount">27</span>개)</h2>
         <button type="button" class="btn-ghost" id="toggleAllDeckBtn">펼치기</button>
       </div>
       <div class="all-list" id="allDeckList" style="display:none;"></div>
@@ -1440,7 +1440,12 @@
     { id: 'c19', en: "Where do we meet?", ko: "우리 어디서 만나요?", tag: "19일차" },
     { id: 'c20', en: "What time do we meet?", ko: "우리 몇 시에 만나요?", tag: "20일차" },
     { id: 'c21', en: "I'm almost there.", ko: "거의 다 왔어요.", tag: "21일차" },
-    { id: 'c22', en: "I'm here now.", ko: "저 지금 도착했어요.", tag: "22일차" }
+    { id: 'c22', en: "I'm here now.", ko: "저 지금 도착했어요.", tag: "22일차" },
+    { id: 'c23', en: "Nice to see you.", ko: "만나서 반가워요.", tag: "23일차" },
+    { id: 'c24', en: "How are you doing?", ko: "어떻게 지내세요? / 잘 지내시죠?", tag: "24일차" },
+    { id: 'c25', en: "I'm doing well, thank you.", ko: "잘 지내요, 감사합니다.", tag: "25일차" },
+    { id: 'c26', en: "How about you?", ko: "당신은요? / 그쪽은 어떠세요?", tag: "26일차" },
+    { id: 'c27', en: "I'm pretty good.", ko: "저 꽤 좋아요. / 잘 지내요.", tag: "27일차" }
   ];
 
   const STAGES = [
@@ -1794,7 +1799,7 @@
   }
 
   function isBuiltinCard(id) {
-    return /^c([1-9]|1[0-9]|2[0-2])$/.test(id);
+    return /^c([1-9]|1[0-9]|2[0-7])$/.test(id);
   }
 
   function speakCard(card, btnEl) {
