@@ -1865,7 +1865,7 @@
         <h2 class="hero-title" id="heroTitle">오늘도, 영어 한 문장</h2>
         <p class="hero-sub">매일 5문장과 기초 문법으로 이어 가는 나만의 암기장</p>
         <div class="hero-stats">
-          <span class="hero-stat">외운 문장 <strong class="mono" id="memoCountPill">0 / 30</strong></span>
+          <span class="hero-stat">외운 문장 <strong class="mono" id="memoCountPill">0 / 31</strong></span>
           <span class="hero-stat">문법 <strong class="mono" id="gramCountPill">0 / 16</strong></span>
         </div>
         <button type="button" class="hero-cta" id="heroStartBtn">오늘의 5문장 시작하기</button>
@@ -1905,7 +1905,7 @@
 
         <div class="card deck-card">
           <div class="card-head">
-            <h2 class="card-title">전체 문장 목록 (<span class="mono" id="totalDeckCount">30</span>개)</h2>
+            <h2 class="card-title">전체 문장 목록 (<span class="mono" id="totalDeckCount">31</span>개)</h2>
             <button type="button" class="btn-ghost" id="toggleAllDeckBtn">펼치기</button>
           </div>
           <div class="all-list" id="allDeckList" style="display:none;"></div>
@@ -2009,7 +2009,8 @@
     { id: 'c27', en: "I'm pretty good.", ko: "저 꽤 좋아요. / 잘 지내요.", tag: "27일차" },
     { id: 'c28', en: "I'm glad to hear that.", ko: "그거 참 다행이네요. / 듣기 좋네요.", tag: "28일차" },
     { id: 'c29', en: "Have a good day.", ko: "좋은 하루 보내세요.", tag: "29일차" },
-    { id: 'c30', en: "See you soon.", ko: "곧 봐요. / 조만간 또 봐요.", tag: "30일차" }
+    { id: 'c30', en: "See you soon.", ko: "곧 봐요. / 조만간 또 봐요.", tag: "30일차" },
+    { id: 'c31', en: "Take care.", ko: "몸조심하세요. / 잘 지내세요.", tag: "31일차" }
   ];
 
   const STAGES = [
@@ -2363,7 +2364,7 @@
   }
 
   function isBuiltinCard(id) {
-    return /^c([1-9]|[1-2][0-9]|30)$/.test(id);
+    return /^c([1-9]|[1-2][0-9]|30|31)$/.test(id);
   }
 
   function speakCard(card, btnEl) {
